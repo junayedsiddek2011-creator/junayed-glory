@@ -1,0 +1,18 @@
+[
+  {
+    "uid": "8483610370",
+    "password": "xxx_IBJ4O_BY_MIDxEMPIRE_ZS6C1",
+    "_dashboard_id": "8483610370",
+    "_reason": "error",
+    "_source_file": "accounts.json",
+    "_removed_at": "2026-11-27 11:38:31"
+  },
+  {
+    "uid": "8501286608",
+    "password": "F365DB5C5A7A1B0D8FB18D01364A8825CB458AB7E4D7FB6954840626279DAF97",
+    "_dashboard_id": "8501286608",
+    "_reason": "error",
+    "_source_file": "accounts.json",
+    "_removed_at": "2026-11-27 12:11:07"
+  }
+]
